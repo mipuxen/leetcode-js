@@ -1,0 +1,11 @@
+{
+  "name": "leetcode-js",
+  "version": "1.0.0",
+  "description": "My LeetCode solutions in JavaScript, each with notes and tests.",
+  "private": true,
+  "scripts": {
+    "new": "node scripts/new-problem.js",
+    "test": "node --test problems/"
+  },
+  "license": "MIT"
+}
