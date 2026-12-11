@@ -1,11 +1,10 @@
 {
-  "name": "leetcode-js",
+  "name": "art-of-trying",
   "version": "1.0.0",
-  "description": "My LeetCode solutions in JavaScript, each with notes and tests.",
+  "description": "My LeetCode solutions in many languages, from JavaScript to C++, with notes.",
   "private": true,
   "scripts": {
-    "new": "node scripts/new-problem.js",
-    "test": "node --test problems/"
+    "new": "node scripts/new-problem.js"
   },
   "license": "MIT"
 }
