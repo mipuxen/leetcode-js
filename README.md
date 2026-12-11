@@ -45,8 +45,19 @@ npm run new -- 2 add-two-numbers medium py cpp   # later: add Python and C++ to 
 
 Only Node.js is needed for the helper script, there are no dependencies.
 
+## Levels
+
+I grow step by step, in every language: from beginner to master.
+
+| Level | Problems | Focus |
+| --- | --- | --- |
+| Beginner | Easy | Syntax, arrays, strings, loops, hash maps |
+| Intermediate | Easy + Medium | Two pointers, sliding window, linked lists, stacks, binary search |
+| Advanced | Medium | Trees, graphs, recursion, backtracking, heaps |
+| Master | Medium + Hard | Dynamic programming, advanced graphs, optimization |
+
 ## Plan
 
 1. The daily problem every day, for the streak
 2. Top Interview 150, starting with Easy: Array / String → Hash Map → Two Pointers → Linked List
-3. Every new language starts by re-solving problems I already solved in JavaScript
+3. Every new language starts at Beginner again, by re-solving problems I already solved in JavaScript
