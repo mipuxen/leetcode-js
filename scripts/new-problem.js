@@ -4,19 +4,29 @@ const fs = require("fs");
 const path = require("path");
 
 const languages = {
-  js: { name: "JavaScript", file: "solution.js" },
-  ts: { name: "TypeScript", file: "solution.ts" },
-  py: { name: "Python", file: "solution.py" },
-  java: { name: "Java", file: "Solution.java" },
-  cs: { name: "C#", file: "Solution.cs" },
-  go: { name: "Go", file: "solution.go" },
-  c: { name: "C", file: "solution.c" },
-  cpp: { name: "C++", file: "solution.cpp" },
+  js:    { name: "JavaScript", file: "solution.js" },
+  ts:    { name: "TypeScript", file: "solution.ts" },
+  py:    { name: "Python", file: "solution.py" },
+  java:  { name: "Java", file: "Solution.java" },
+  cs:    { name: "C#", file: "Solution.cs" },
+  go:    { name: "Go", file: "solution.go" },
+  kt:    { name: "Kotlin", file: "Solution.kt" },
+  swift: { name: "Swift", file: "Solution.swift" },
+  dart:  { name: "Dart", file: "solution.dart" },
+  php:   { name: "PHP", file: "solution.php" },
+  rb:    { name: "Ruby", file: "solution.rb" },
+  rs:    { name: "Rust", file: "solution.rs" },
+  scala: { name: "Scala", file: "Solution.scala" },
+  ex:    { name: "Elixir", file: "solution.ex" },
+  erl:   { name: "Erlang", file: "solution.erl" },
+  rkt:   { name: "Racket", file: "solution.rkt" },
+  c:     { name: "C", file: "solution.c" },
+  cpp:   { name: "C++", file: "solution.cpp" },
 };
 
 const [number, slug, difficulty = "easy", ...chosen] = process.argv.slice(2);
 if (!number || !slug) {
-  console.log("Usage: npm run new -- <number> <slug> <easy|medium|hard> [js ts py java cs go c cpp]");
+  console.log("Usage: npm run new -- <number> <slug> <easy|medium|hard> [language codes, see README]");
   process.exit(1);
 }
 

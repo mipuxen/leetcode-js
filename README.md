@@ -7,16 +7,28 @@ Profile: [leetcode.com/u/mipuxen](https://leetcode.com/u/mipuxen/) · Started De
 
 ## Languages
 
-| Language | File | Status |
-| --- | --- | --- |
-| JavaScript | `solution.js` | In progress |
-| TypeScript | `solution.ts` | Planned |
-| Python | `solution.py` | Planned |
-| Java | `Solution.java` | Planned |
-| C# | `Solution.cs` | Planned |
-| Go | `solution.go` | Planned |
-| C | `solution.c` | Planned |
-| C++ | `solution.cpp` | Planned |
+| Language | Code | File | Status |
+| --- | --- | --- | --- |
+| JavaScript | `js` | `solution.js` | In progress |
+| TypeScript | `ts` | `solution.ts` | Planned |
+| Python | `py` | `solution.py` | Planned |
+| Java | `java` | `Solution.java` | Planned |
+| C# | `cs` | `Solution.cs` | Planned |
+| Go | `go` | `solution.go` | Planned |
+| Kotlin | `kt` | `Solution.kt` | Planned |
+| Swift | `swift` | `Solution.swift` | Planned |
+| Dart | `dart` | `solution.dart` | Planned |
+| PHP | `php` | `solution.php` | Planned |
+| Ruby | `rb` | `solution.rb` | Planned |
+| Rust | `rs` | `solution.rs` | Planned |
+| Scala | `scala` | `Solution.scala` | Planned |
+| Elixir | `ex` | `solution.ex` | Planned |
+| Erlang | `erl` | `solution.erl` | Planned |
+| Racket | `rkt` | `solution.rkt` | Planned |
+| C | `c` | `solution.c` | Planned |
+| C++ | `cpp` | `solution.cpp` | Planned |
+
+One language at a time, each one from beginner to master. C++ comes last.
 
 ## Solved
 
